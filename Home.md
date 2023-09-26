@@ -18,10 +18,10 @@ See the main [Small Basic forum thread for SB-Prime](https://social.msdn.microso
 4] Run SB-Prime.exe 
  
 # Documentation
-A short guide to debugging with SB-Prime ([How to Debug](http://litdev.co.uk/forum/HowToDebug.pdf)).
+A short guide to debugging with SB-Prime ([How to Debug](http://litdev.uk/forum/HowToDebug.pdf)).
 
 # Plugins
-Plugins may be written for SB-Prime.  A sample VS 2017 project to get you started may be downloaded from [litdev.co.uk/downloads/SBSamplePlugin.zip](http://litdev.co.uk/downloads/SBSamplePlugin.zip).
+Plugins may be written for SB-Prime.  A sample VS 2017 project to get you started may be downloaded from [litdev.uk/downloads/SBSamplePlugin.zip](http://litdev.uk/downloads/SBSamplePlugin.zip).
 
 A GitHub version of the plugin sample source code is also available from [https://github.com/litdev1/SBSamplePlugin](https://github.com/litdev1/SBSamplePlugin).
 
